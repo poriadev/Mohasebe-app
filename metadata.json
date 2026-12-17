@@ -1,0 +1,6 @@
+{
+  "name": "محاسبه هفتگی",
+  "description": "اپلیکیشن شخصی ثبت امتیاز کارهای روتین با تقویم شمسی و ارزیابی هفتگی، ماهانه و سالانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
